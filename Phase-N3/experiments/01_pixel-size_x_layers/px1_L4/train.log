@@ -1,0 +1,12 @@
+[2026-10-24T23:59:27] === 01_pixel-size_x_layers/px1_L4 | data_mode=full | loss=baseline | alpha=None | detector=standard | L=4 | px=1 | M=60 | epochs=10
+[2026-10-25T00:01:24] epoch 1/10 accuracy=0.865491 loss=0.744428 val_accuracy=0.881000 val_loss=0.643366
+[2026-10-25T00:03:19] epoch 2/10 accuracy=0.890309 loss=0.620223 val_accuracy=0.881600 val_loss=0.619539
+[2026-10-25T00:05:14] epoch 3/10 accuracy=0.891655 loss=0.601508 val_accuracy=0.883200 val_loss=0.609577
+[2026-10-25T00:07:09] epoch 4/10 accuracy=0.891800 loss=0.592074 val_accuracy=0.884200 val_loss=0.603374
+[2026-10-25T00:09:03] epoch 5/10 accuracy=0.892618 loss=0.586180 val_accuracy=0.885000 val_loss=0.599196
+[2026-10-25T00:10:58] epoch 6/10 accuracy=0.893345 loss=0.582266 val_accuracy=0.886000 val_loss=0.596387
+[2026-10-25T00:12:53] epoch 7/10 accuracy=0.893255 loss=0.579468 val_accuracy=0.885800 val_loss=0.594263
+[2026-10-25T00:14:47] epoch 8/10 accuracy=0.893345 loss=0.577337 val_accuracy=0.885200 val_loss=0.592522
+[2026-10-25T00:16:42] epoch 9/10 accuracy=0.893891 loss=0.575630 val_accuracy=0.885400 val_loss=0.591056
+[2026-10-25T00:18:37] epoch 10/10 accuracy=0.893964 loss=0.574216 val_accuracy=0.885400 val_loss=0.589850
+[2026-10-25T00:18:48] Completed 01_pixel-size_x_layers/px1_L4 | best epoch 6 | val_accuracy=0.8860 | 19.2 min

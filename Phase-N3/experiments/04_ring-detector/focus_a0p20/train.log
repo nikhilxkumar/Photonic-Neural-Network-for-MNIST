@@ -1,0 +1,13 @@
+[2026-10-25T03:57:24] === 04_ring-detector/focus_a0p20 | data_mode=full | loss=focus | alpha=0.2 | detector=ring | L=3 | px=1 | M=60 | epochs=10
+[2026-10-25T03:57:26] Initial gradient balance: {'norm_cls': 1.9180301427841187, 'norm_focus': 3.46573805809021, 'weighted_gradient_ratio': 0.3613851557831136}
+[2026-10-25T03:58:56] epoch 1/10 accuracy=0.834745 cls_loss=0.919852 focus_loss=5.369783 loss=1.993804 val_accuracy=0.862400 val_cls_loss=0.808433 val_focus_loss=5.178924 val_loss=1.844217
+[2026-10-25T04:00:25] epoch 2/10 accuracy=0.868855 cls_loss=0.784029 focus_loss=5.088987 loss=1.801833 val_accuracy=0.865200 val_cls_loss=0.792654 val_focus_loss=5.063397 val_loss=1.805335
+[2026-10-25T04:01:54] epoch 3/10 accuracy=0.870855 cls_loss=0.774589 focus_loss=5.016417 loss=1.777877 val_accuracy=0.868600 val_cls_loss=0.786133 val_focus_loss=5.020570 val_loss=1.790247
+[2026-10-25T04:03:23] epoch 4/10 accuracy=0.872109 cls_loss=0.771582 focus_loss=4.983532 loss=1.768291 val_accuracy=0.867600 val_cls_loss=0.784516 val_focus_loss=4.993176 val_loss=1.783153
+[2026-10-25T04:04:52] epoch 5/10 accuracy=0.872182 cls_loss=0.770520 focus_loss=4.957726 loss=1.762062 val_accuracy=0.866200 val_cls_loss=0.783833 val_focus_loss=4.968471 val_loss=1.777528
+[2026-10-25T04:06:21] epoch 6/10 accuracy=0.872855 cls_loss=0.769223 focus_loss=4.940193 loss=1.757262 val_accuracy=0.866200 val_cls_loss=0.782559 val_focus_loss=4.956230 val_loss=1.773805
+[2026-10-25T04:07:50] epoch 7/10 accuracy=0.873255 cls_loss=0.767609 focus_loss=4.933110 loss=1.754228 val_accuracy=0.867800 val_cls_loss=0.781566 val_focus_loss=4.950322 val_loss=1.771632
+[2026-10-25T04:09:18] epoch 8/10 accuracy=0.873909 cls_loss=0.766678 focus_loss=4.927867 loss=1.752247 val_accuracy=0.869000 val_cls_loss=0.781147 val_focus_loss=4.944484 val_loss=1.770044
+[2026-10-25T04:10:47] epoch 9/10 accuracy=0.873582 cls_loss=0.766042 focus_loss=4.923961 loss=1.750832 val_accuracy=0.868200 val_cls_loss=0.780203 val_focus_loss=4.942521 val_loss=1.768708
+[2026-10-25T04:12:16] epoch 10/10 accuracy=0.873582 cls_loss=0.765098 focus_loss=4.922623 loss=1.749625 val_accuracy=0.868800 val_cls_loss=0.778956 val_focus_loss=4.942199 val_loss=1.767395
+[2026-10-25T04:12:25] Completed 04_ring-detector/focus_a0p20 | best epoch 8 | val_accuracy=0.8690 | 14.8 min

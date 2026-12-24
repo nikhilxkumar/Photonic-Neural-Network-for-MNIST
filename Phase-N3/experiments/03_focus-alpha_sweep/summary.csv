@@ -1,0 +1,11 @@
+group,run_id,status,detector,loss_mode,alpha_focus,power_reference,num_phase_layers,phase_pixel_lambda,mask_pixels,trainable_phase_parameters,epochs,epochs_completed,best_epoch,best_val_accuracy,restored_val_accuracy,optical_val_accuracy,elapsed_seconds,run_dir
+03_focus-alpha_sweep,a0p00,completed,standard,focus,0.0,input,3,1.0,60,10800,8,8,8,0.8841999769210815,0.8841999769210815,0.8842,713.6992853999836,03_focus-alpha_sweep/a0p00
+03_focus-alpha_sweep,a0p01,completed,standard,focus,0.01,input,3,1.0,60,10800,8,8,8,0.8841999769210815,0.8841999769210815,0.8842,713.4704684729804,03_focus-alpha_sweep/a0p01
+03_focus-alpha_sweep,a0p05,completed,standard,focus,0.05,input,3,1.0,60,10800,8,8,8,0.8849999904632568,0.8849999904632568,0.885,714.3571954520303,03_focus-alpha_sweep/a0p05
+03_focus-alpha_sweep,a0p10,completed,standard,focus,0.1,input,3,1.0,60,10800,8,8,3,0.879800021648407,0.879800021648407,0.8798,713.7329854600248,03_focus-alpha_sweep/a0p10
+03_focus-alpha_sweep,a0p20,completed,standard,focus,0.2,input,3,1.0,60,10800,8,8,8,0.8673999905586243,0.8673999905586243,0.8674,713.861301277997,03_focus-alpha_sweep/a0p20
+03_focus-alpha_sweep,a0p50,completed,standard,focus,0.5,input,3,1.0,60,10800,8,8,8,0.798799991607666,0.798799991607666,0.7988,714.0981358389836,03_focus-alpha_sweep/a0p50
+03_focus-alpha_sweep,a0p80,completed,standard,focus,0.8,input,3,1.0,60,10800,8,8,6,0.7770000100135803,0.7770000100135803,0.777,714.2347860739683,03_focus-alpha_sweep/a0p80
+03_focus-alpha_sweep,a1p00,completed,standard,focus,1.0,input,3,1.0,60,10800,8,8,8,0.7698000073432922,0.7698000073432922,0.7698,713.9958149710437,03_focus-alpha_sweep/a1p00
+03_focus-alpha_sweep,a2p00,completed,standard,focus,2.0,input,3,1.0,60,10800,8,8,2,0.7573999762535095,0.7573999762535095,0.7574,712.8369714250439,03_focus-alpha_sweep/a2p00
+03_focus-alpha_sweep,a4p00,completed,standard,focus,4.0,input,3,1.0,60,10800,8,8,6,0.7526000142097473,0.7526000142097473,0.7526,713.8718626059708,03_focus-alpha_sweep/a4p00

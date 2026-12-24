@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "run": {
+    "group": "03_focus-alpha_sweep",
+    "run_id": "a4p00",
+    "data_mode": "full",
+    "loss_mode": "focus",
+    "alpha_focus": 4.0,
+    "power_reference": "input",
+    "num_phase_layers": 3,
+    "phase_pixel_lambda": 1.0,
+    "mask_pixels": null,
+    "epochs": 8,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "detector": {
+      "kind": "standard",
+      "path": "data/10_classes_standard.npy"
+    },
+    "wavelength": 1.0,
+    "grid_points": 500,
+    "domain_size_lambda": 150.0,
+    "propagation_distance_lambda": 30.0,
+    "phase_mask_size_lambda": 60.0,
+    "eps_fraction": 1e-08,
+    "power_floor": 1e-12,
+    "notes": "",
+    "schema_version": 1
+  },
+  "derived": {
+    "mask_pixels": 60,
+    "mask_grid_samples": 200,
+    "delta_rho": 0.3,
+    "delta_z": 30.0,
+    "domain_size": 150.0,
+    "effective_phase_pixel_lambda": 1.0,
+    "trainable_phase_parameters": 10800,
+    "detector": {
+      "kind": "standard",
+      "path": "data/10_classes_standard.npy",
+      "mask_sha256": "91ee2c1dad8f99784280d37f8ab25245f13c6bde0fd683bdc98a9db05ec5925c",
+      "active_samples_per_class": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "resolved_path": "/mnt/home/ademir.ildefonso/repositories/aias-in/pnn_phase3/data/10_classes_standard.npy",
+      "file_sha256": "875ad224b40d593de910531097ea7207af1b3a8c15b1010241c299a3c621a73d",
+      "region_side": 28
+    },
+    "dataset_sizes": {
+      "train": 55000,
+      "val": 5000,
+      "test": 10000
+    }
+  },
+  "environment": {
+    "python": "3.12.6",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.3",
+    "host": "mws05",
+    "gpus": [
+      "/physical_device:GPU:0"
+    ],
+    "pnn_py_sha256": "cd5a21f0874ffcf27217bc02da0bd3a0374db6ccf5a43757b24996056ab9332f"
+  }
+}

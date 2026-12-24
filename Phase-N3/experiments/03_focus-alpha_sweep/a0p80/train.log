@@ -1,0 +1,11 @@
+[2026-10-25T02:53:29] === 03_focus-alpha_sweep/a0p80 | data_mode=full | loss=focus | alpha=0.8 | detector=standard | L=3 | px=1 | M=60 | epochs=8
+[2026-10-25T02:53:31] Initial gradient balance: {'norm_cls': 1.6517996788024902, 'norm_focus': 3.242081642150879, 'weighted_gradient_ratio': 1.5702057493131762}
+[2026-10-25T02:55:02] epoch 1/8 accuracy=0.745782 cls_loss=1.481124 focus_loss=3.527464 loss=4.303092 val_accuracy=0.771200 val_cls_loss=1.393962 val_focus_loss=3.345633 val_loss=4.070465
+[2026-10-25T02:56:31] epoch 2/8 accuracy=0.780018 cls_loss=1.368723 focus_loss=3.310066 loss=4.016780 val_accuracy=0.772000 val_cls_loss=1.373947 val_focus_loss=3.313199 val_loss=4.024505
+[2026-10-25T02:58:00] epoch 3/8 accuracy=0.780236 cls_loss=1.357274 focus_loss=3.295515 loss=3.993688 val_accuracy=0.773600 val_cls_loss=1.367964 val_focus_loss=3.307055 val_loss=4.013608
+[2026-10-25T02:59:29] epoch 4/8 accuracy=0.781218 cls_loss=1.352936 focus_loss=3.292763 loss=3.987145 val_accuracy=0.774000 val_cls_loss=1.364650 val_focus_loss=3.306234 val_loss=4.009639
+[2026-10-25T03:00:58] epoch 5/8 accuracy=0.782091 cls_loss=1.350498 focus_loss=3.293120 loss=3.984991 val_accuracy=0.776800 val_cls_loss=1.362367 val_focus_loss=3.306750 val_loss=4.007764
+[2026-10-25T03:02:28] epoch 6/8 accuracy=0.782927 cls_loss=1.348742 focus_loss=3.293631 loss=3.983662 val_accuracy=0.777000 val_cls_loss=1.361171 val_focus_loss=3.306545 val_loss=4.006407
+[2026-10-25T03:03:57] epoch 7/8 accuracy=0.783073 cls_loss=1.348010 focus_loss=3.292592 loss=3.982091 val_accuracy=0.777000 val_cls_loss=1.360718 val_focus_loss=3.305041 val_loss=4.004750
+[2026-10-25T03:05:26] epoch 8/8 accuracy=0.783018 cls_loss=1.348020 focus_loss=3.291433 loss=3.981160 val_accuracy=0.777000 val_cls_loss=1.360902 val_focus_loss=3.303964 val_loss=4.004074
+[2026-10-25T03:05:35] Completed 03_focus-alpha_sweep/a0p80 | best epoch 6 | val_accuracy=0.7770 | 11.9 min

@@ -1,0 +1,17 @@
+# PNN-Project dependencies. Install into a virtual environment with:
+#   python -m pip install -r requirements.txt
+# Only minimum versions are required. The versions the project was validated with are listed in README.md.
+# For an NVIDIA GPU, see "GPU" in the installation section of README.md.
+
+# Model, training and inference. TensorFlow >= 2.16 ships Keras 3, which the saved weights (.weights.h5) need.
+tensorflow>=2.16
+
+# Numerical code and figures
+numpy>=1.26
+matplotlib>=3.8
+
+# Tables in the notebook
+pandas>=2.0
+
+# Running the notebook (VS Code or Jupyter)
+ipykernel>=6

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "run": {
+    "group": "04_ring-detector",
+    "run_id": "focus_a0p20",
+    "data_mode": "full",
+    "loss_mode": "focus",
+    "alpha_focus": 0.2,
+    "power_reference": "input",
+    "num_phase_layers": 3,
+    "phase_pixel_lambda": 1.0,
+    "mask_pixels": null,
+    "epochs": 10,
+    "batch_size": 8,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "detector": {
+      "kind": "ring",
+      "side": 4,
+      "radius": 10
+    },
+    "wavelength": 1.0,
+    "grid_points": 500,
+    "domain_size_lambda": 150.0,
+    "propagation_distance_lambda": 30.0,
+    "phase_mask_size_lambda": 60.0,
+    "eps_fraction": 1e-08,
+    "power_floor": 1e-12,
+    "notes": "Compare with 03_focus-alpha_sweep/a0p20 (standard detector; 8 vs 10 epochs in full mode).",
+    "schema_version": 1
+  },
+  "derived": {
+    "mask_pixels": 60,
+    "mask_grid_samples": 200,
+    "delta_rho": 0.3,
+    "delta_z": 30.0,
+    "domain_size": 150.0,
+    "effective_phase_pixel_lambda": 1.0,
+    "trainable_phase_parameters": 10800,
+    "detector": {
+      "kind": "ring",
+      "side": 4,
+      "radius": 10,
+      "mask_sha256": "23f2199af4e2cda9ed236c0c7fb41a907d8cf9ff83664f03bd76b3fe15120270",
+      "active_samples_per_class": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "dataset_sizes": {
+      "train": 55000,
+      "val": 5000,
+      "test": 10000
+    }
+  },
+  "environment": {
+    "python": "3.12.6",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.3",
+    "host": "mws05",
+    "gpus": [
+      "/physical_device:GPU:0"
+    ],
+    "pnn_py_sha256": "cd5a21f0874ffcf27217bc02da0bd3a0374db6ccf5a43757b24996056ab9332f"
+  }
+}

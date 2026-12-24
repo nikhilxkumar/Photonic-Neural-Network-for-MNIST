@@ -1,0 +1,18 @@
+{
+  "data_mode": "full",
+  "loss_mode": "focus",
+  "alpha_focus": 0.0,
+  "power_reference": "input",
+  "num_phase_layers": 3,
+  "phase_pixel_lambda": 1.0,
+  "epochs": 8,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "seed": 42,
+  "detector_file": "data/10_classes_standard.npy",
+  "wavelength": 1.0,
+  "grid_points": 500,
+  "domain_size_lambda": 150.0,
+  "propagation_distance_lambda": 30.0,
+  "phase_mask_size_lambda": 60.0
+}

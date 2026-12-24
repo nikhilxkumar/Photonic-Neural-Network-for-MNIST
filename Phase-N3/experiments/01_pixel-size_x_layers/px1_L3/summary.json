@@ -1,0 +1,22 @@
+{
+  "status": "completed",
+  "started_at": "2026-10-24T23:44:09",
+  "finished_at": "2026-10-24T23:59:22",
+  "epochs_completed": 10,
+  "terminated_early": false,
+  "best_epoch": 10,
+  "best_val_accuracy": 0.8855999708175659,
+  "train_accuracy_at_best_epoch": 0.8943818211555481,
+  "val_loss_at_best_epoch": 0.5966339111328125,
+  "restored_val_metrics": {
+    "accuracy": 0.8855999708175659,
+    "loss": 0.5966339111328125
+  },
+  "restored_val_accuracy": 0.8855999708175659,
+  "restored_val_loss": 0.5966339111328125,
+  "optical_val_accuracy": 0.8856,
+  "initial_gradient_balance": null,
+  "elapsed_seconds": 903.6182953169919,
+  "checkpoint": "best.weights.h5",
+  "checkpoint_monitor": "val_accuracy (max)"
+}

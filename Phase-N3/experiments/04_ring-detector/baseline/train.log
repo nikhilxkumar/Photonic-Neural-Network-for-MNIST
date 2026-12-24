@@ -1,0 +1,12 @@
+[2026-10-25T03:42:07] === 04_ring-detector/baseline | data_mode=full | loss=baseline | alpha=None | detector=ring | L=3 | px=1 | M=60 | epochs=10
+[2026-10-25T03:43:40] epoch 1/10 accuracy=0.859891 loss=0.769134 val_accuracy=0.876200 val_loss=0.659762
+[2026-10-25T03:45:10] epoch 2/10 accuracy=0.889036 loss=0.632968 val_accuracy=0.878600 val_loss=0.632156
+[2026-10-25T03:46:41] epoch 3/10 accuracy=0.892000 loss=0.611631 val_accuracy=0.880200 val_loss=0.620595
+[2026-10-25T03:48:11] epoch 4/10 accuracy=0.892564 loss=0.601157 val_accuracy=0.882400 val_loss=0.613382
+[2026-10-25T03:49:40] epoch 5/10 accuracy=0.893218 loss=0.595006 val_accuracy=0.883000 val_loss=0.608750
+[2026-10-25T03:51:10] epoch 6/10 accuracy=0.893727 loss=0.590854 val_accuracy=0.883400 val_loss=0.605386
+[2026-10-25T03:52:40] epoch 7/10 accuracy=0.893891 loss=0.587832 val_accuracy=0.883600 val_loss=0.602859
+[2026-10-25T03:54:10] epoch 8/10 accuracy=0.894345 loss=0.585497 val_accuracy=0.884400 val_loss=0.600975
+[2026-10-25T03:55:40] epoch 9/10 accuracy=0.894382 loss=0.583599 val_accuracy=0.884200 val_loss=0.599553
+[2026-10-25T03:57:11] epoch 10/10 accuracy=0.894382 loss=0.582026 val_accuracy=0.884400 val_loss=0.598412
+[2026-10-25T03:57:19] Completed 04_ring-detector/baseline | best epoch 8 | val_accuracy=0.8844 | 15.0 min

@@ -1,0 +1,62 @@
+{"time": "2026-10-24T23:26:08", "event": "campaign_start", "command": "train_campaign.py --data-mode full", "selected": 30}
+{"time": "2026-10-24T23:26:08", "event": "run_start", "run": "01_pixel-size_x_layers/px1_L1"}
+{"time": "2026-10-24T23:33:00", "event": "run_done", "run": "01_pixel-size_x_layers/px1_L1", "seconds": 411.6}
+{"time": "2026-10-24T23:33:00", "event": "run_start", "run": "01_pixel-size_x_layers/px1_L2"}
+{"time": "2026-10-24T23:44:04", "event": "run_done", "run": "01_pixel-size_x_layers/px1_L2", "seconds": 663.7}
+{"time": "2026-10-24T23:44:04", "event": "run_start", "run": "01_pixel-size_x_layers/px1_L3"}
+{"time": "2026-10-24T23:59:22", "event": "run_done", "run": "01_pixel-size_x_layers/px1_L3", "seconds": 918.8}
+{"time": "2026-10-24T23:59:22", "event": "run_start", "run": "01_pixel-size_x_layers/px1_L4"}
+{"time": "2026-10-25T00:18:48", "event": "run_done", "run": "01_pixel-size_x_layers/px1_L4", "seconds": 1166.0}
+{"time": "2026-10-25T00:18:48", "event": "run_start", "run": "01_pixel-size_x_layers/px2_L1"}
+{"time": "2026-10-25T00:25:43", "event": "run_done", "run": "01_pixel-size_x_layers/px2_L1", "seconds": 414.8}
+{"time": "2026-10-25T00:25:43", "event": "run_start", "run": "01_pixel-size_x_layers/px2_L2"}
+{"time": "2026-10-25T00:36:47", "event": "run_done", "run": "01_pixel-size_x_layers/px2_L2", "seconds": 663.7}
+{"time": "2026-10-25T00:36:47", "event": "run_start", "run": "01_pixel-size_x_layers/px2_L3"}
+{"time": "2026-10-25T00:52:06", "event": "run_done", "run": "01_pixel-size_x_layers/px2_L3", "seconds": 918.7}
+{"time": "2026-10-25T00:52:06", "event": "run_start", "run": "01_pixel-size_x_layers/px2_L4"}
+{"time": "2026-10-25T01:11:30", "event": "run_done", "run": "01_pixel-size_x_layers/px2_L4", "seconds": 1164.3}
+{"time": "2026-10-25T01:11:30", "event": "run_start", "run": "02_mask-pixels_sweep/M010"}
+{"time": "2026-10-25T01:20:25", "event": "run_done", "run": "02_mask-pixels_sweep/M010", "seconds": 534.9}
+{"time": "2026-10-25T01:20:25", "event": "run_start", "run": "02_mask-pixels_sweep/M020"}
+{"time": "2026-10-25T01:29:19", "event": "run_done", "run": "02_mask-pixels_sweep/M020", "seconds": 534.2}
+{"time": "2026-10-25T01:29:19", "event": "run_start", "run": "02_mask-pixels_sweep/M030"}
+{"time": "2026-10-25T01:38:13", "event": "run_done", "run": "02_mask-pixels_sweep/M030", "seconds": 534.4}
+{"time": "2026-10-25T01:38:14", "event": "run_start", "run": "02_mask-pixels_sweep/M040"}
+{"time": "2026-10-25T01:47:07", "event": "run_done", "run": "02_mask-pixels_sweep/M040", "seconds": 533.8}
+{"time": "2026-10-25T01:47:07", "event": "run_start", "run": "02_mask-pixels_sweep/M050"}
+{"time": "2026-10-25T01:56:00", "event": "run_done", "run": "02_mask-pixels_sweep/M050", "seconds": 532.6}
+{"time": "2026-10-25T01:56:00", "event": "run_start", "run": "02_mask-pixels_sweep/M060"}
+{"time": "2026-10-25T02:04:54", "event": "run_done", "run": "02_mask-pixels_sweep/M060", "seconds": 533.9}
+{"time": "2026-10-25T02:04:54", "event": "run_start", "run": "02_mask-pixels_sweep/M080"}
+{"time": "2026-10-25T02:13:48", "event": "run_done", "run": "02_mask-pixels_sweep/M080", "seconds": 534.1}
+{"time": "2026-10-25T02:13:48", "event": "run_start", "run": "02_mask-pixels_sweep/M100"}
+{"time": "2026-10-25T02:22:43", "event": "run_done", "run": "02_mask-pixels_sweep/M100", "seconds": 535.0}
+{"time": "2026-10-25T02:22:43", "event": "run_start", "run": "02_mask-pixels_sweep/M150"}
+{"time": "2026-10-25T02:31:36", "event": "run_done", "run": "02_mask-pixels_sweep/M150", "seconds": 533.4}
+{"time": "2026-10-25T02:31:36", "event": "run_start", "run": "02_mask-pixels_sweep/M200"}
+{"time": "2026-10-25T02:40:30", "event": "run_done", "run": "02_mask-pixels_sweep/M200", "seconds": 533.3}
+{"time": "2026-10-25T02:40:30", "event": "run_start", "run": "03_focus-alpha_sweep/a0p00"}
+{"time": "2026-10-25T02:52:39", "event": "run_done", "run": "03_focus-alpha_sweep/a0p00", "seconds": 729.1}
+{"time": "2026-10-25T02:52:39", "event": "run_start", "run": "03_focus-alpha_sweep/a0p01"}
+{"time": "2026-10-25T02:04:48", "event": "run_done", "run": "03_focus-alpha_sweep/a0p01", "seconds": 728.6}
+{"time": "2026-10-25T02:04:48", "event": "run_start", "run": "03_focus-alpha_sweep/a0p05"}
+{"time": "2026-10-25T02:16:57", "event": "run_done", "run": "03_focus-alpha_sweep/a0p05", "seconds": 729.9}
+{"time": "2026-10-25T02:16:58", "event": "run_start", "run": "03_focus-alpha_sweep/a0p10"}
+{"time": "2026-10-25T02:29:06", "event": "run_done", "run": "03_focus-alpha_sweep/a0p10", "seconds": 728.9}
+{"time": "2026-10-25T02:29:07", "event": "run_start", "run": "03_focus-alpha_sweep/a0p20"}
+{"time": "2026-10-25T02:41:16", "event": "run_done", "run": "03_focus-alpha_sweep/a0p20", "seconds": 729.0}
+{"time": "2026-10-25T02:41:16", "event": "run_start", "run": "03_focus-alpha_sweep/a0p50"}
+{"time": "2026-10-25T02:53:25", "event": "run_done", "run": "03_focus-alpha_sweep/a0p50", "seconds": 729.8}
+{"time": "2026-10-25T02:53:25", "event": "run_start", "run": "03_focus-alpha_sweep/a0p80"}
+{"time": "2026-10-25T03:05:35", "event": "run_done", "run": "03_focus-alpha_sweep/a0p80", "seconds": 729.6}
+{"time": "2026-10-25T03:05:35", "event": "run_start", "run": "03_focus-alpha_sweep/a1p00"}
+{"time": "2026-10-25T03:17:45", "event": "run_done", "run": "03_focus-alpha_sweep/a1p00", "seconds": 729.6}
+{"time": "2026-10-25T03:17:45", "event": "run_start", "run": "03_focus-alpha_sweep/a2p00"}
+{"time": "2026-10-25T03:29:54", "event": "run_done", "run": "03_focus-alpha_sweep/a2p00", "seconds": 728.9}
+{"time": "2026-10-25T03:29:54", "event": "run_start", "run": "03_focus-alpha_sweep/a4p00"}
+{"time": "2026-10-25T03:42:03", "event": "run_done", "run": "03_focus-alpha_sweep/a4p00", "seconds": 729.1}
+{"time": "2026-10-25T03:42:03", "event": "run_start", "run": "04_ring-detector/baseline"}
+{"time": "2026-10-25T03:57:20", "event": "run_done", "run": "04_ring-detector/baseline", "seconds": 917.0}
+{"time": "2026-10-25T03:57:20", "event": "run_start", "run": "04_ring-detector/focus_a0p20"}
+{"time": "2026-10-25T04:12:26", "event": "run_done", "run": "04_ring-detector/focus_a0p20", "seconds": 905.6}
+{"time": "2026-10-25T04:12:26", "event": "campaign_end", "trained": 30, "skipped": 0, "failed": 0}

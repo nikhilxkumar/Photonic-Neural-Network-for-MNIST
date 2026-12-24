@@ -1,0 +1,3 @@
+group,run_id,status,detector,loss_mode,alpha_focus,power_reference,num_phase_layers,phase_pixel_lambda,mask_pixels,trainable_phase_parameters,epochs,epochs_completed,best_epoch,best_val_accuracy,restored_val_accuracy,optical_val_accuracy,elapsed_seconds,run_dir
+04_ring-detector,baseline,completed,ring,baseline,,,3,1.0,60,10800,10,10,8,0.8844000101089478,0.8844000101089478,0.8844,902.655023698986,04_ring-detector/baseline
+04_ring-detector,focus_a0p20,completed,ring,focus,0.2,input,3,1.0,60,10800,10,10,8,0.8690000176429749,0.8690000176429749,0.869,890.2178179990151,04_ring-detector/focus_a0p20

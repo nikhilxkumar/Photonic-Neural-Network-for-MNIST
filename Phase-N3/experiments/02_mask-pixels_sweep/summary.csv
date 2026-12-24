@@ -1,0 +1,11 @@
+group,run_id,status,detector,loss_mode,alpha_focus,power_reference,num_phase_layers,phase_pixel_lambda,mask_pixels,trainable_phase_parameters,epochs,epochs_completed,best_epoch,best_val_accuracy,restored_val_accuracy,optical_val_accuracy,elapsed_seconds,run_dir
+02_mask-pixels_sweep,M010,completed,standard,baseline,,,2,6.0,10,200,8,8,3,0.3937999904155731,0.3937999904155731,0.3938,522.7184108259971,02_mask-pixels_sweep/M010
+02_mask-pixels_sweep,M020,completed,standard,baseline,,,2,3.0,20,800,8,8,8,0.8118000030517578,0.8118000030517578,0.8118,521.9771115490003,02_mask-pixels_sweep/M020
+02_mask-pixels_sweep,M030,completed,standard,baseline,,,2,2.0,30,1800,8,8,7,0.868399977684021,0.868399977684021,0.8684,521.8326341659995,02_mask-pixels_sweep/M030
+02_mask-pixels_sweep,M040,completed,standard,baseline,,,2,1.5,40,3200,8,8,6,0.878000020980835,0.878000020980835,0.878,521.7006966680055,02_mask-pixels_sweep/M040
+02_mask-pixels_sweep,M050,completed,standard,baseline,,,2,1.2,50,5000,8,8,3,0.8799999952316284,0.8799999952316284,0.88,520.4786403470207,02_mask-pixels_sweep/M050
+02_mask-pixels_sweep,M060,completed,standard,baseline,,,2,1.0,60,7200,8,8,7,0.8831999897956848,0.8831999897956848,0.8832,521.8446217559977,02_mask-pixels_sweep/M060
+02_mask-pixels_sweep,M080,completed,standard,baseline,,,2,0.75,80,12800,8,8,8,0.8848000168800354,0.8848000168800354,0.8848,521.9231006230111,02_mask-pixels_sweep/M080
+02_mask-pixels_sweep,M100,completed,standard,baseline,,,2,0.6,100,20000,8,8,6,0.8849999904632568,0.8849999904632568,0.885,522.8675091189798,02_mask-pixels_sweep/M100
+02_mask-pixels_sweep,M150,completed,standard,baseline,,,2,0.4,150,45000,8,8,8,0.8858000040054321,0.8858000040054321,0.8858,520.7150117499987,02_mask-pixels_sweep/M150
+02_mask-pixels_sweep,M200,completed,standard,baseline,,,2,0.3,200,80000,8,8,8,0.885200023651123,0.885200023651123,0.8852,521.1799413519911,02_mask-pixels_sweep/M200

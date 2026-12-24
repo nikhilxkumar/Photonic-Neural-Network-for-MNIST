@@ -1,0 +1,10 @@
+[2026-10-25T01:47:11] === 02_mask-pixels_sweep/M050 | data_mode=full | loss=baseline | alpha=None | detector=standard | L=2 | px=1.2 | M=50 | epochs=8
+[2026-10-25T01:48:18] epoch 1/8 accuracy=0.853455 loss=0.863520 val_accuracy=0.871600 val_loss=0.739926
+[2026-10-25T01:49:24] epoch 2/8 accuracy=0.883691 loss=0.710502 val_accuracy=0.878000 val_loss=0.700438
+[2026-10-25T01:50:29] epoch 3/8 accuracy=0.886818 loss=0.685188 val_accuracy=0.880000 val_loss=0.684341
+[2026-10-25T01:51:33] epoch 4/8 accuracy=0.888091 loss=0.672065 val_accuracy=0.879200 val_loss=0.676178
+[2026-10-25T01:52:38] epoch 5/8 accuracy=0.889109 loss=0.663702 val_accuracy=0.878800 val_loss=0.670906
+[2026-10-25T01:53:43] epoch 6/8 accuracy=0.889709 loss=0.657703 val_accuracy=0.878000 val_loss=0.667033
+[2026-10-25T01:54:48] epoch 7/8 accuracy=0.889582 loss=0.652956 val_accuracy=0.878000 val_loss=0.663639
+[2026-10-25T01:55:53] epoch 8/8 accuracy=0.889673 loss=0.649025 val_accuracy=0.878400 val_loss=0.660767
+[2026-10-25T01:56:00] Completed 02_mask-pixels_sweep/M050 | best epoch 3 | val_accuracy=0.8800 | 8.7 min

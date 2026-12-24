@@ -1,0 +1,73 @@
+{
+  "data_mode": "full",
+  "created_at": "2026-10-24T23:26:08",
+  "updated_at": "2026-10-24T23:26:08",
+  "epochs_policy": {
+    "01_pixel-size_x_layers": 10,
+    "02_mask-pixels_sweep": 8,
+    "03_focus-alpha_sweep": 8,
+    "04_ring-detector": 10
+  },
+  "dataset": {
+    "train": 55000,
+    "val": 5000,
+    "test": 10000
+  },
+  "groups": [
+    {
+      "dir": "01_pixel-size_x_layers",
+      "title": "Phase-pixel size and number of phase layers (Essentials)",
+      "runs": [
+        "px1_L1",
+        "px1_L2",
+        "px1_L3",
+        "px1_L4",
+        "px2_L1",
+        "px2_L2",
+        "px2_L3",
+        "px2_L4"
+      ]
+    },
+    {
+      "dir": "02_mask-pixels_sweep",
+      "title": "Number of trainable phase pixels M per mask (fixed 60-lambda mask)",
+      "runs": [
+        "M010",
+        "M020",
+        "M030",
+        "M040",
+        "M050",
+        "M060",
+        "M080",
+        "M100",
+        "M150",
+        "M200"
+      ]
+    },
+    {
+      "dir": "03_focus-alpha_sweep",
+      "title": "Focus-loss weight alpha",
+      "runs": [
+        "a0p00",
+        "a0p01",
+        "a0p05",
+        "a0p10",
+        "a0p20",
+        "a0p50",
+        "a0p80",
+        "a1p00",
+        "a2p00",
+        "a4p00"
+      ]
+    },
+    {
+      "dir": "04_ring-detector",
+      "title": "Ring detector: baseline vs focus",
+      "runs": [
+        "baseline",
+        "focus_a0p20"
+      ]
+    }
+  ],
+  "last_command": "/mnt/home/ademir.ildefonso/repositories/aias-in/.venv-exp/bin/python train_campaign.py --data-mode full"
+}
